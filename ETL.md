@@ -10,6 +10,6 @@
 
 # **Implementation:**
 For ETL process scheduling, there are 4 azure functions to load data for ADOC, MDOC and MS County data. These functions run in cloud as per schedule configured in host.json file.
-1. ### **ImportAdocInmateData **
+### **1. ImportAdocInmateData**
 Importing data for Adoc report (AL) is two step process. First data is copied from UnitedStates_Inmate (sequentum-ingest) to UnitedStates_Inmate (pbie-dashboardsqlapi). Subsequent Run copy updates from UnitedStates_Inmate_Change_Tracking (sequentum-ingest). Second step sends the new case numbers to Sequentum through api call.
 2. ### **ImportAdocInmateData**
