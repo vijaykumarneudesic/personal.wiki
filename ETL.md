@@ -15,4 +15,6 @@ Importing data for Adoc report (AL) is two step process. First data is copied fr
 ### **2. Import Adoc Court Data** (ImportAdocCourtData.cs)
 Once Sequentum process copy cases to Alabama_Court (sequentum-ingest), ImportAdocCourtData copy case details to UnitedStates_Inmate (pbie-dashboardsqlapi)
 ### **3. Import Mdoc Inmate Data** (ImportMdocInmateData.cs)
-Data is copied (MS) from UnitedStates_Inmate (sequentum-ingest) to UnitedStates_Inmate (pbie-dashboardsqlapi). Subsequent Run copy updates from UnitedStates_Inmate_Change_Tracking (sequentum-ingest)
+For MDOC report, data is copied (MS) from UnitedStates_Inmate (sequentum-ingest) to UnitedStates_Inmate (pbie-dashboardsqlapi). Subsequent Run copy updates from UnitedStates_Inmate_Change_Tracking (sequentum-ingest)
+### **4. Import MS County Data** (ImportMSCountyData.cs)
+Individual 
