@@ -14,3 +14,5 @@ For ETL process scheduling, there are 4 azure functions to load data for ADOC, M
 Importing data for Adoc report (AL) is two step process. First data is copied from UnitedStates_Inmate (sequentum-ingest) to UnitedStates_Inmate (pbie-dashboardsqlapi). Subsequent Run copy updates from UnitedStates_Inmate_Change_Tracking (sequentum-ingest). Second step sends the new case numbers to Sequentum through api call.
 ### **2. Import Adoc Court Data** (ImportAdocCourtData.cs)
 Once Sequentum process copy cases to Alabama_Court (sequentum-ingest), ImportAdocCourtData copy case details to UnitedStates_Inmate (pbie-dashboardsqlapi)
+### **3. Import Mdoc Inmate Data** (ImportMdocInmateData.cs)
+Data is copied (MS) from UnitedStates_Inmate (sequentum-ingest) to UnitedStates_Inmate (pbie-dashboardsqlapi). Subsequent Run copy updates from UnitedStates_Inmate_Change_Tracking (sequentum-ingest)
